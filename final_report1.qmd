@@ -46,6 +46,8 @@ The goal of this project is to determine the following questions:
 
 # Data sources
 
+This project uses two data sets. The first is a fish-predation data set that I recorded myself from Coral City Camera footage as an undergraduate student (recorded April 2026). The raw file contains `r nrow(raw_data)` observations and `r ncol(raw_data)` columns. After cleaning, each observation includes the date and timepoint of the observation (date/time), the fish's scientific name (categorical), its fork length in centimeters (numeric), and the number of bites it took (numeric count). The second data set is the Natural Earth country polygons (medium scale), accessed through the `rnaturalearth` R package on November 15, 2026 [@naturalearth]. I used it only as a base layer for the study-site map.
+
 # Data processing
 
 I processed my data sets using R with the `tidyverse` and `janitor` packages. The script `scripts/01_processing/data_processing.R` reads the raw CSV file and standardizes the column names to snake_case with `janitor::clean_names()`. It then removes nine columns I did not need for this analysis (`time_of_bite`, `fish_id`, `duration_min`, `unique_fish_id`, `merged`, `position_on_tray`, `sheet`, `species`, and `age_phase`), filters out impossible values (`number_of_bites` less than 0), and sorts the data chronologically by date and time-point. The cleaned data has `r nrow(predation)` rows and `r ncol(predation)` columns. I then grouped by species and calculated total bites, mean bites, mean fork length, and the number of observations (`n`) for each. Both tables were exported to `data/processed/`. For the map, I created a point for the CCC site (longitude -80.151, latitude 25.774), scaled to the total number of bites, and cropped the Natural Earth polygons to southeast Florida with the `sf` package.
@@ -73,7 +75,5 @@ ggplot(data = bite_summary,
   labs(x = "Total bites", y = "Scientific name") +
   theme_bw()
 ```
-
-### 
 
 # References
