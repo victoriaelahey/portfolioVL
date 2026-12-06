@@ -18,13 +18,6 @@ bibliography: references.bib
 #| include: false
 
 library(tidyverse)
-library(janitor)
-library(sf)
-library(rnaturalearth)
-library(rnaturalearthdata)
-library(ggspatial)
-library(mapview) 
-library(tinytex)
 
 raw_data <- read_csv("data/raw/fish_predation.csv")
 predation <- read_csv("data/processed/fish_predation.csv")
