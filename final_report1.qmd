@@ -65,8 +65,8 @@ knitr::include_graphics("results/img/coral_city_camera_map.png")
 ```{r}
 #| label: fig-size
 #| fig-cap: "**Number of bites by fish size and species.** Each point is one fish observed biting *Porites astreoides* fragments at the Coral City Camera, plotted by its fork length (cm) and the number of bites it took. Points are colored by species and slightly jittered so overlapping observations are visible."
-#| fig-width: 3
-#| fig-height: 2
+#| fig-width: 5
+#| fig-height: 3
 
 ggplot(data = predation,
        mapping = aes(x = fork_length_cm,
