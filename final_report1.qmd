@@ -5,7 +5,7 @@ author: "Victoria Ellen Lahey"
 date: today
 format:
   pdf:
-    embed-resources: true
+    fig-pos: "H"
 execute:
   echo: false
   warning: false
@@ -34,13 +34,14 @@ bite_summary <- read_csv("data/processed/bite_summary.csv")
 
 # Introduction
 
-Corallivory by reef fishes is an important but understudied interaction that can significantly influence coral health and the success of reef restoration efforts, particularly for coral species of massive morphologies (i.e., brain and boulder corals). As coral restoration techniques such as microfragmentation become more widely used, scientists have documented significant predation on small coral outplants, presenting a restoration bottleneck. However, quantifying corallivorous fish behavior is challenging due to diver presence that can alter natural feeding patterns. To address this limitation, we used a Coral-Baited Remote Underwater Video System (CBRUVS) to quantify the frequency and identity of reef fish predation on Porites asteroides microfragments deployed in the Port of Miami. This CBRUVS design enables continuous, diver-independent video observations of fish and coral interactions by using trays of fragmented coral as “bait.” Video footage was analyzed to record predation events, fish species, and bite frequency. Predation patterns varied significantly among the species with *Sparisoma viride* exhibiting the highest bite rates, greatest variability in feeding behavior, and highest total bites per individual across all samplings periods. In contrast, *Halichoeres bivittatus* and *Haemulon aurolineatum* were frequently observed near the coral tray but exhibited low bite rates which suggest that many interactions represented opportunistic grazing and not true corallivory. Peak predation occurred during the initial deployment and declined across sampling days. These findings identify *Sparisoma viride* as the primary driver of coral predation at the Port of Miami study site.
+Corallivory by reef fishes is an important but understudied interaction that can significantly influence coral health and the success of reef restoration efforts, particularly for coral species of massive morphologies (i.e., brain and boulder corals). As coral restoration techniques such as microfragmentation become more widely used, scientists have documented significant predation on small coral outplants, presenting a restoration bottleneck. However, quantifying corallivorous fish behavior is challenging due to diver presence that can alter natural feeding patterns. To address this limitation, I used a Coral-Baited Remote Underwater Video System (CBRUVS) to quantify the frequency and identity of reef fish predation on *Porites asteroides* microfragments deployed in the Port of Miami. This CBRUVS design enables continuous, diver-independent video observations of fish and coral interactions by using trays of fragmented coral as “bait.” Video footage was analyzed to record predation events, fish species, and bite frequency. Predation patterns varied significantly among the species with *Sparisoma viride* exhibiting the highest bite rates, greatest variability in feeding behavior, and highest total bites per individual across all samplings periods. In contrast, *Halichoeres bivittatus* and *Haemulon aurolineatum* were frequently observed near the coral tray but exhibited low bite rates which suggest that many interactions represented opportunistic grazing and not true corallivory.
 
 # Objective(s)
 
-- Which fish species predated on *Porites astreoides* fragments the most?
+This project examines which fish species bite *Porites astreoides* microfragments at the Coral City Camera and whether fish size influences how much they bite.
 
-- Was there a trend whether the number of bites per fish is related to fork length?
+- Which fish species took the most bites from *Porites astreoides* fragments?
+- Is the number of bites per fish related to fork length?
 
 # Data sources
 

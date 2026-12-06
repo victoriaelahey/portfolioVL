@@ -10,6 +10,9 @@ Coral City Camera footage. It cleans the raw data into a tidy format, summarizes
 bites by species, visualizes how bite counts vary across species and fish size,
 and maps the study site.
 
+## Final report
+
+[Read the final report (PDF)](final_report.pdf)
 
 ## Data sources
 
@@ -49,6 +52,9 @@ and maps the study site.
 
 - `README.md`: This file, documenting the project
 - `portfolioVL.Rproj`: RStudio portfolio project file
+
+
+
 
 
 
