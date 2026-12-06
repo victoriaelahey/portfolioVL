@@ -1,10 +1,10 @@
 ---
-title: "Which Fish Eat Coral? Predation on *Porites astreoides* Fragments"
+title: "Predation on *Porites astreoides* Fragments"
 subtitle: "Evidence from Coral City Camera Footage in the Port of Miami"
 author: "Victoria Ellen Lahey"
 date: today
 format:
-  html:
+  pdf:
     embed-resources: true
 execute:
   echo: false
