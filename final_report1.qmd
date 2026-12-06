@@ -18,6 +18,13 @@ bibliography: references.bib
 #| include: false
 
 library(tidyverse)
+library(janitor)
+library(readr)
+library(sf)
+library(rnaturalearth)
+library(rnaturalearthdata)
+library(ggspatial)
+library(mapview) 
 library(tinytex)
 
 raw_data <- read_csv("data/raw/fish_predation.csv")
@@ -40,6 +47,8 @@ The goal of this project is to determine the following questions:
 # Data sources
 
 # Data processing
+
+I processed my data sets using R with the `tidyverse` and `janitor` packages. The script `scripts/01_processing/data_processing.R` reads the raw CSV file and standardizes the column names to snake_case with `janitor::clean_names()`. It then removes nine columns I did not need for this analysis (`time_of_bite`, `fish_id`, `duration_min`, `unique_fish_id`, `merged`, `position_on_tray`, `sheet`, `species`, and `age_phase`), filters out impossible values (`number_of_bites` less than 0), and sorts the data chronologically by date and time-point. The cleaned data has `r nrow(predation)` rows and `r ncol(predation)` columns. I then grouped by species and calculated total bites, mean bites, mean fork length, and the number of observations (`n`) for each. Both tables were exported to `data/processed/`. For the map, I created a point for the CCC site (longitude -80.151, latitude 25.774), scaled to the total number of bites, and cropped the Natural Earth polygons to southeast Florida with the `sf` package.
 
 # Main findings
 
