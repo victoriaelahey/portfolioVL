@@ -1,7 +1,8 @@
 ---
-title: "Fish Predation on *Porites astreoides* Coral Fragments"
-subtitle: "Bite counts by species and fish size at Coral City Camera, PortMiami"
+title: "Which Fish Eat Coral? Predation on *Porites astreoides* Fragments"
+subtitle: "Evidence from Coral City Camera Footage in the Port of Miami"
 author: "Victoria Ellen Lahey"
+date: today
 format:
   html:
     embed-resources: true
@@ -9,25 +10,16 @@ execute:
   echo: false
   warning: false
   message: false
+bibliography: references.bib
 ---
 
-```{r setup}
-library(sf) 
-library(rnaturalearth) 
-library(rnaturalearthdata)
-library(ggspatial) 
-library(mapview) 
-library(janitor)
-library(readr)
+```{r}
+#| label: setup
+#| include: false
+
 library(tidyverse)
 
-fish_predation <- read_csv("data/processed/fish_predation.csv")
+raw_data <- read_csv("data/raw/fish_predation.csv")
+predation <- read_csv("data/processed/fish_predation.csv")
 bite_summary <- read_csv("data/processed/bite_summary.csv")
-```
-
-You can add options to executable code like this
-
-```{r}
-#| echo: false
-2 * 2
 ```
