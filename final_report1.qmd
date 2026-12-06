@@ -19,7 +19,6 @@ bibliography: references.bib
 
 library(tidyverse)
 library(janitor)
-library(readr)
 library(sf)
 library(rnaturalearth)
 library(rnaturalearthdata)
@@ -45,7 +44,7 @@ This project examines which fish species bite *Porites astreoides* microfragment
 
 # Data sources
 
-This project uses two data sets. The first is a fish-predation data set that I recorded myself from Coral City Camera footage as an undergraduate student (recorded April 2026). The raw file contains `r nrow(raw_data)` observations and `r ncol(raw_data)` columns. After cleaning, each observation includes the date and timepoint of the observation (date/time), the fish's scientific name (categorical), its fork length in centimeters (numeric), and the number of bites it took (numeric count). The second data set is the Natural Earth country polygons (medium scale), accessed through the `rnaturalearth` R package on November 15, 2026 [@naturalearth]. I used it only as a base layer for the study-site map.
+This project uses two data sets. The first is a fish-predation data set that I recorded myself from Coral City Camera footage as an undergraduate student (recorded April 2026) [@lahey2026]. The raw file contains `r nrow(raw_data)` observations and `r ncol(raw_data)` columns. After cleaning, each observation includes the date and timepoint of the observation (date/time), the fish's scientific name (categorical), its fork length in centimeters (numeric), and the number of bites it took (numeric count). The second data set is the Natural Earth country polygons (medium scale), accessed through the `rnaturalearth` R package on November 15, 2026 [@naturalearth]. I used it only as a base layer for the study-site map.
 
 # Data processing
 
@@ -79,7 +78,6 @@ ggplot(data = predation,
        color = "Species") +
   theme_bw() +
   theme(legend.text = element_text(face = "italic"))
-
 ```
 
 # References
