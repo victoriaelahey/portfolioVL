@@ -34,11 +34,9 @@ bite_summary <- read_csv("data/processed/bite_summary.csv")
 
 # Introduction
 
-Corallivory by reef fishes is an important but understudied interaction that can significantly influence coral health and the success of reef restoration efforts, particularly for coral species of massive morphologies (i.e., brain and boulder corals). As coral restoration techniques such as microfragmentation become more widely used, scientists have documented significant predation on small coral outplants, presenting a restoration bottleneck. However, quantifying corallivorous fish behavior is challenging due to diver presence that can alter natural feeding patterns. To address this limitation, we used a Coral-Baited Remote Underwater Video System (CBRUVS) to quantify the frequency and identity of reef fish predation on Porites asteroides microfragments deployed in the Port of Miami. This CBRUVS design enables continuous, diver-independent video observations of fish and coral interactions by using trays of fragmented coral as “bait.” Video footage was analyzed to record predation events, fish species, and bite frequency. Predation patterns varied significantly among the species with *Sparisoma viride* exhibiting the highest bite rates, greatest variability in feeding behavior, and highest total bites per individual across all samplings periods. In contrast, *Halichoeres bivittatus* and *Haemulon aurolineatum* were frequently observed near the coral tray but exhibited low bite rates which suggest that many interactions represented opportunistic grazing and not true corallivory. Peak predation occurred during the initial deployment and declined across sampling days. These findings identify *Sparisoma viride* as the primary driver of coral predation at the Port of Miami study site. The results demonstrate that the utility of remote video systems for quantifying coral-fish interactions provides a foundation for improved monitoring approaches.
+Corallivory by reef fishes is an important but understudied interaction that can significantly influence coral health and the success of reef restoration efforts, particularly for coral species of massive morphologies (i.e., brain and boulder corals). As coral restoration techniques such as microfragmentation become more widely used, scientists have documented significant predation on small coral outplants, presenting a restoration bottleneck. However, quantifying corallivorous fish behavior is challenging due to diver presence that can alter natural feeding patterns. To address this limitation, we used a Coral-Baited Remote Underwater Video System (CBRUVS) to quantify the frequency and identity of reef fish predation on Porites asteroides microfragments deployed in the Port of Miami. This CBRUVS design enables continuous, diver-independent video observations of fish and coral interactions by using trays of fragmented coral as “bait.” Video footage was analyzed to record predation events, fish species, and bite frequency. Predation patterns varied significantly among the species with *Sparisoma viride* exhibiting the highest bite rates, greatest variability in feeding behavior, and highest total bites per individual across all samplings periods. In contrast, *Halichoeres bivittatus* and *Haemulon aurolineatum* were frequently observed near the coral tray but exhibited low bite rates which suggest that many interactions represented opportunistic grazing and not true corallivory. Peak predation occurred during the initial deployment and declined across sampling days. These findings identify *Sparisoma viride* as the primary driver of coral predation at the Port of Miami study site.
 
 # Objective(s)
-
-The goal of this project is to determine the following questions:
 
 - Which fish species predated on *Porites astreoides* fragments the most?
 
@@ -54,26 +52,33 @@ I processed my data sets using R with the `tidyverse` and `janitor` packages. Th
 
 # Main findings
 
+Fish predation at the Coral City Camera (@fig-map) was dominated by *Sparisoma viride*, which accounted for `r round(100 * max(bite_summary$total_bites) / sum(bite_summary$total_bites))`% of the `r sum(bite_summary$total_bites)` bites recorded. This species also showed the highest and most variable number of bites per fish, with individuals taking up to `r max(predation$number_of_bites)` bites (@fig-size). Most fish that bit the fragments were small, with fork lengths of roughly 10-20 cm, and bite counts did not increase with fish size. Instead, the highest counts came from mid-sized *S. viride*, while the largest individuals (over 35 cm) took only a few bites. *Halichoeres bivittatus* and *Haemulon aurolineatum* had the second and third most bites, but neither is known to be corallivorous. Their interactions with the fragments may therefore reflect grazing on algae or invertebrates growing on the fragments rather than direct coral predation.
+
 ```{r}
 #| label: fig-map
 #| fig-cap: "**Location of the Coral City Camera study site in the Port of Miami, Florida.** The red point marks the camera where fish predation on *Porites astreoides* microfragments was recorded, and its size is scaled to the total number of bites recorded across all species. Base map: Natural Earth."
-#| out-width: "80%"
+#| out-width: "55%"
 
 knitr::include_graphics("results/img/coral_city_camera_map.png")
 ```
 
 ```{r}
-#| label: fig-bites
-#| fig-cap: "**Total bites on *Porites astreoides* fragments by fish species.** Bars show the total number of bites recorded for each species from Coral City Camera footage, ordered from most to fewest bites."
-#| fig-width: 7
-#| fig-height: 4
+#| label: fig-size
+#| fig-cap: "**Number of bites by fish size and species.** Each point is one fish observed biting *Porites astreoides* fragments at the Coral City Camera, plotted by its fork length (cm) and the number of bites it took. Points are colored by species and slightly jittered so overlapping observations are visible."
+#| fig-width: 5
+#| fig-height: 3
 
-ggplot(data = bite_summary,
-       mapping = aes(x = total_bites,
-                     y = fct_reorder(scientific_name, total_bites))) +
-  geom_col(fill = "blue") +
-  labs(x = "Total bites", y = "Scientific name") +
-  theme_bw()
+ggplot(data = predation,
+       mapping = aes(x = fork_length_cm,
+                     y = number_of_bites,
+                     color = scientific_name)) +
+  geom_jitter(alpha = 0.6, width = 0.3, height = 0.2) +
+  labs(x = "Fork length (cm)",
+       y = "Number of bites",
+       color = "Species") +
+  theme_bw() +
+  theme(legend.text = element_text(face = "italic"))
+
 ```
 
 # References
