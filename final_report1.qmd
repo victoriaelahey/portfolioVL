@@ -43,4 +43,28 @@ The goal of this project is to determine the following questions:
 
 # Main findings
 
+```{r}
+#| label: fig-map
+#| fig-cap: "**Location of the Coral City Camera study site in the Port of Miami, Florida.** The red point marks the camera where fish predation on *Porites astreoides* microfragments was recorded, and its size is scaled to the total number of bites recorded across all species. Base map: Natural Earth."
+#| out-width: "80%"
+
+knitr::include_graphics("results/img/coral_city_camera_map.png")
+```
+
+```{r}
+#| label: fig-bites
+#| fig-cap: "**Total bites on *Porites astreoides* fragments by fish species.** Bars show the total number of bites recorded for each species from Coral City Camera footage, ordered from most to fewest bites."
+#| fig-width: 7
+#| fig-height: 4
+
+ggplot(data = bite_summary,
+       mapping = aes(x = total_bites,
+                     y = fct_reorder(scientific_name, total_bites))) +
+  geom_col(fill = "blue") +
+  labs(x = "Total bites", y = "Scientific name") +
+  theme_bw()
+```
+
+### 
+
 # References
