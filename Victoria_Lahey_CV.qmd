@@ -1,0 +1,26 @@
+---
+title: "Your Name"
+format: typst
+---
+
+email\@example.com \| phone \| LinkedIn \| GitHub
+
+## Education
+
+**University**, Degree (expected year)
+
+## Projects
+
+**Project title** (R, tidyverse)
+
+- What you did, with what, and what came out of it
+
+## Experience
+
+**Role**, Organisation (dates)
+
+- Action, task, result
+
+## Skills
+
+R, tidyverse, data cleaning, data visualisation
