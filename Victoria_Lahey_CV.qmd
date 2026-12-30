@@ -1,9 +1,16 @@
 ---
-title: "Your Name"
-format: typst
+title: "Victoria Lahey"
+subtitle: "Marine Conservation MPS Student - AAUS Scientific Diver"
+author: "Victoria Ellen Lahey"
+format:
+  pdf:
+    fig-pos: "H"
+execute:
+  echo: false
+  warning: false
+  message: false
+bibliography: references.bib
 ---
-
-email\@example.com \| phone \| LinkedIn \| GitHub
 
 ## Education
 
