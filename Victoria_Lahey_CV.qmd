@@ -1,33 +1,125 @@
 ---
-title: "Victoria Lahey"
-subtitle: "Marine Conservation MPS Student - AAUS Scientific Diver"
-author: "Victoria Ellen Lahey"
 format:
-  pdf:
-    fig-pos: "H"
-execute:
-  echo: false
-  warning: false
-  message: false
-bibliography: references.bib
+  typst:
+    papersize: us-letter
+    margin: {x: 0.8in, y: 0.66in}
+    fontsize: 10.5pt
 ---
 
-## Education
+```{=typst}
+#let teal = rgb("#1f4e5a")
+#let grey = rgb("#52656f")
+#show heading: set text(fill: teal, size: 12pt)
+#show heading: set block(above: 1.2em, below: 0.8em)
+#let entry(role, dates) = block(below: 0.6em)[*#role* #h(1fr) #text(fill: grey, dates)]
+#text(size: 27pt, weight: "bold", fill: teal)[Victoria Lahey]
 
-**University**, Degree (expected year)
+*Marine Conservation MPS Student • AAUS Scientific Diver*
 
-## Projects
+#text(fill: grey, size: 10pt)[Miami, FL | (772) 559-2448 | vel28\@miami.edu]
+```
+# Introduction
 
-**Project title** (R, tidyverse)
+As a Marine Conservation MPS student at the University of Miami, I am deeply passionate about coral reef research, restoration, and science communication. Through my experience in scientific diving, independent research, ecological data analysis, and citizen science, I have developed a strong interest in understanding and advancing coral conservation through hands-on research and community engagement.
 
-- What you did, with what, and what came out of it
+# Education
 
-## Experience
+```{=typst}
+#entry("Master of Professional Science, Marine Conservation", "2026–Present")
+```
+University of Miami, Rosenstiel School of Marine, Atmospheric, and Earth Science
 
-**Role**, Organisation (dates)
+```{=typst}
+#entry("Bachelor of Arts, Marine Affairs", "2022–2026")
+```
+University of Miami, Rosenstiel School of Marine, Atmospheric, and Earth Science
 
-- Action, task, result
+Minor: Ecosystem Science and Policy
 
-## Skills
+# Research experience & senior thesis
 
-R, tidyverse, data cleaning, data visualisation
+```{=typst}
+#entry("Undergraduate Researcher", "Fall 2025–Spring 2026")
+```
+Lirman Coral Restoration and Benthic Ecology Lab, University of Miami
+
+Senior thesis: *Quantifying the Impacts of Fish Predation on Porites astreoides Using a Coral-Baited Remote Underwater Video System (CBRUVS)*
+
+- Conducted independent research investigating species-specific coral predation pressure and temporal feeding patterns to inform coral restoration practices.
+
+- Contributed to the design, construction, leak testing and field deployment of CBRUVS, including PVC frames and underwater camera housings.
+
+- Analyzed underwater video to identify fish species, document predation behavior, quantify bite rates and evaluate temporal patterns in coral--fish interactions.
+
+- Supported coral restoration field activities and trained as a Scientific Lead for Rescue a Reef expeditions and Lirman Lab dive days.
+
+# Scientific presentations
+
+Florida Marine Science Educators Association (FMSEA) Annual Conference, Harbor Branch Oceanographic Institute --- senior thesis poster presentation, April 2026.
+
+Rosenstiel Undergraduate Research Symposium, University of Miami --- senior thesis poster presentation, April 2026.
+
+# Scientific diving & certifications
+
+**Scientific diving:** AAUS scientific diver (University of Miami); 30+ logged scientific dives.
+
+**Diving certifications:** PADI Advanced Open Water; SDI Enriched Air (Nitrox).
+
+**Additional certifications:** SEAFAN BleachWatch; UF Biotility Biotechnician Assistant.
+
+{{< pagebreak >}}
+
+# Coral conservation & science communication
+
+```{=typst}
+#entry("Johnson Center Coral Conservation Fellow", "Summer 2025")
+```
+Rescue a Reef, University of Miami
+
+- Co-hosted citizen science coral restoration expeditions and supported community education and outreach, including lab tours and virtual reality demonstrations.
+
+- Captured underwater photography and videography and produced educational multimedia content highlighting coral conservation and restoration activities.
+
+- Developed "Macro Monday," a capstone project that showcased unique coral species and genotypes through macro videography.
+
+- Conducted SEAFAN BleachWatch surveys at coral restoration sites.
+
+```{=typst}
+#entry("Outreach Intern", "Spring 2024–Spring 2026")
+```
+Xavier Cortada Foundation
+
+- Supported climate education for school students and led presentations at the Broward Youth Climate Summit; taught climate science through the Cortada Academy.
+
+- Contributed to "The Underwater" climate art project and edited and published website content to promote environmental awareness and community engagement.
+
+# Additional laboratory experience
+
+```{=typst}
+#entry("Laboratory Intern", "Summers 2020–2022")
+```
+Ocean Research and Conservation Association (ORCA)
+
+- Led a Citizen Science pollution-mapping team through collecting water and sediment samples at different sites to track nutrient levels and pollution in the Indian River Lagoon.
+
+- Educated environmental camp students on biodiversity identification and fish dissection, including processing fish organs and muscle samples.
+
+- Assisted with microcystin toxicity work on fish samples from the Indian River Lagoon and Lake Okeechobee.
+
+# Research & technical skills
+
+**Coral and field research:** Coral husbandry; coral health monitoring; reef fish identification; video analysis; scientific diving and equipment deployment.
+
+**Data and spatial analysis:** RStudio packages such as; ggplot2, readr, dplyr, tidyr, quarto and Arc-GIS mapping.
+
+**Research instrumentation:** PVC fabrication, underwater housing construction and vacuum leak testing.
+
+**Laboratory and communication:** Water and sediment sampling, fish dissection and sample processing; scientific writing, public speaking, environmental education, Adobe Creative Cloud, underwater photography/videography and website editing.
+
+# Relevant coursework
+
+AAUS Scientific Diver Training Course; Marine Conservation Biology; Introduction to Data Management and Visualization for Environmental Scientists (R-Studio course); Tropical Marine Biology; Marine Geographic Information Systems (GIS); Science and Natural History Media Production (Spring 2026); Instrument Design and Quick Prototyping for the Marine and Environmental Scientist (Spring 2026); Reef Coral Biology, Ecology, and Conservation (Spring 2026)
+
+# Awards & fellowships
+
+Johnson Center Coral Conservation Fellowship (2025); Dean's Honor Roll (2026); University of Miami MPS merit-based tuition waiver (2026).
